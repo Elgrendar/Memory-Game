@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <title>Juego de Memoria</title>
-    <link rel="stylesheet" href="style.css"></link>
-    <script src="app.js" charset="utf-8"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juego de memoria en HTML, CSS y JavaScript</title>
+  <meta name="description" content="Juego de memoria de parejas hecho con HTML, CSS y JavaScript sin librerías.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
-
 <body>
+  <main class="game">
+    <h1>Juego de memoria</h1>
 
-    <h3>Puntuación: <span id="result"></span></h3>
-
-    <div id="grid" class="grid">
+    <div class="stats" aria-live="polite">
+      <p>Movimientos: <strong id="moves">0</strong></p>
+      <p>Parejas: <strong id="pairs">0</strong> / <span id="total-pairs">0</span></p>
+      <p>Tiempo: <strong id="time">0:00</strong></p>
     </div>
-    <div id="play"></div>
 
+    <p id="message" class="message" role="status"></p>
+
+    <div id="board" class="board" aria-label="Tablero de cartas"></div>
+
+    <button id="restart" class="restart" type="button">Jugar de nuevo</button>
+  </main>
 </body>
-
 </html>
