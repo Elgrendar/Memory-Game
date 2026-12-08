@@ -2,6 +2,8 @@
 
 Juego de parejas para un jugador hecho con HTML, CSS y JavaScript, sin librerías ni dependencias.
 
+**[Jugar ahora](https://elgrendar.github.io/Memory-Game/)**
+
 Tutorial paso a paso en el blog: [Programar tu juego en HTML5 y JS](https://rafacampanero.es/programar-tu-juego-en-html5-y-js/)
 
 ## Cómo se juega
